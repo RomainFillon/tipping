@@ -1,0 +1,8 @@
+{
+  "literature": 44,
+  "computed": 230,
+  "computed_network": 68,
+  "total": 274,
+  "computed_json_entries": 277,
+  "note": "counts of manuscript/values.tex as written by make_tables_values.py. 'computed_json_entries' is the larger number in computed.json, which includes macros listed in REMOVED_MACROS that are never emitted."
+}
